@@ -9,3 +9,13 @@ image::docs/event_storm.jpg[]
 == Tell Me More!
 
 There will be more docs. I promise!
+
+== Build and security checks
+
+Use Temurin Java 17.0.21.1+2 and Maven 3.10.3. The Java source target remains 8;
+current test tools require a newer build JDK. Run `mvn --batch-mode verify`.
+The hosted workflow runs the tests and generates a CycloneDX dependency list,
+including test dependencies. It checks that list with networking disabled.
+No dependency list is submitted to a public scanner. A passing dependency check
+does not establish deployment or product behavior. These are workshop projects;
+lab exercises remain intentionally incomplete where marked in the source.
